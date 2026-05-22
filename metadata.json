@@ -1,0 +1,6 @@
+{
+  "name": "Parth Dhanaji Bankar Portfolio",
+  "description": "A dark-themed portfolio for Parth Dhanaji Bankar, featuring custom animated graphic UI, real-time GitHub integration, and an interactive Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
